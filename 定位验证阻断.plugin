@@ -1,5 +1,6 @@
 #!name=iReloc Anti-Snapback
 #!desc=阻止苹果用于 Wi-Fi / 蜂窝基站定位验证的域名（gs-loc），以稳定远距离虚拟 GPS 定位，同时不影响 Apple 地图的正常使用。
+#!icon=https://raw.githubusercontent.com/lige47/lige_icon/refs/heads/main/icon/05icon/quanqiu(1).png
 
 [Rule]
 DOMAIN-SUFFIX,gs-loc.apple.com,REJECT
